@@ -12,7 +12,7 @@ AngularJS is a complete JavaScript framework for creating dynamic and interactiv
 5. A Dev Server ([**Codekit**](https://incident57.com/codekit/) is this best tool if you're on Mac OS.)
 
 ### Table of Contents
-1. [Get Started](/Get-Started)
+1. [Get Started](Get-Started)
 2. Controllers
 3. Directives & Views
 4. Services
